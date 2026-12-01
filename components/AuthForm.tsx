@@ -164,6 +164,12 @@ const AuthForm = ({ type }: { type: FormType }) => {
 
             {errorMessage && <p className="error-message">*{errorMessage}</p>}
 
+            {type === "sign-in" && (
+              <Button asChild variant="outline" className="h-[52px] w-full rounded-full border-light-200/40 text-light-100">
+                <Link href="/guest">Continue as guest</Link>
+              </Button>
+            )}
+
             <div className="body-2 flex justify-center">
               <p className="text-light-100">
                 {type === "sign-in"
